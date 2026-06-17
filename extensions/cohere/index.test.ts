@@ -35,7 +35,9 @@ function captureCoherePayload(context: Context): Record<string, unknown> {
     return {} as ReturnType<StreamFn>;
   };
 
-  void createCohereCompletionsWrapper(baseStreamFn)(requireCohereModel(), context, {
+  const streamFn = createCohereCompletionsWrapper(baseStreamFn);
+  expect(streamFn).toBeTypeOf("function");
+  void streamFn?.(requireCohereModel(), context, {
     onPayload: (payload) => {
       captured = payload as Record<string, unknown>;
     },

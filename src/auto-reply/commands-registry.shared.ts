@@ -10,6 +10,7 @@ import type {
   CommandTier,
 } from "./commands-registry.types.js";
 import { BASE_THINKING_LEVELS, type ThinkLevel } from "./thinking.shared.js";
+import { listThinkingLevelLabels } from "./thinking.js";
 
 type ListThinkingLevels = (
   provider?: string | null,
@@ -157,6 +158,12 @@ export function buildBuiltinChatCommands(
   const configuredThinkingLevels =
     params.listThinkingLevels ?? (() => BROWSER_SAFE_THINKING_LEVELS);
   const listThinkingLevelChoices: ListThinkingLevels = (provider, model, catalog) => {
+    // Use dynamic thinking levels from model catalog when available
+    const dynamicLevels = listThinkingLevelLabels(provider, model, catalog);
+    if (dynamicLevels && dynamicLevels.length > 0) {
+      return ["default", ...dynamicLevels.filter((level) => level !== "default")];
+    }
+    // Fallback to browser-safe static levels
     const levels = configuredThinkingLevels(provider, model, catalog);
     return ["default", ...levels.filter((level) => level !== "default")];
   };

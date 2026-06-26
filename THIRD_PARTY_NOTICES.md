@@ -4,6 +4,8 @@ This file records third-party notices for code or substantial implementation
 portions incorporated into OpenClaw source, beyond normal package-manager
 dependency metadata.
 
+**Last updated:** June 2026
+
 ## Pi / pi-mono
 
 Portions of OpenClaw were adapted from Pi / pi-mono, and OpenClaw also depends

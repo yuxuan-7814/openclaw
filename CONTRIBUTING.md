@@ -66,7 +66,7 @@ Welcome to the lobster tank! 🦞
   - GitHub [@jalehman](https://github.com/jalehman) · X: [@jlehman\_](https://x.com/jlehman_)
 
 - **Radek Sienkiewicz** - Docs, Control UI
-  - GitHub [@velvet-shark](https://github.com/velvet-shark) · X: [@velvet_shark](https://twitter.com/velvet_shark)
+  - GitHub: [@velvet-shark](https://github.com/velvet-shark) · X: [@velvet_shark](https://x.com/velvet_shark)
 
 - **Muhammed Mukhthar** - Mattermost, CLI
   - GitHub [@mukhtharcm](https://github.com/mukhtharcm) · X: [@mukhtharcm](https://x.com/mukhtharcm)
